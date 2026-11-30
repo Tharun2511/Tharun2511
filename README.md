@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Debugging vector retrieval while polishing the UI reminds me that latency beats fancy prompts every time.”_
+> _“Debugging prompts feels like refactoring code—both require tracing hidden assumptions before the system finally behaves.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
