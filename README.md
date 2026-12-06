@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Debugging vector retrieval while refactoring the Next.js UI reminds me why data pipelines matter more than flashy models.”_
+> _“RAG pipelines feel like puzzle pieces; I keep refactoring until the LLM actually respects the retrieval context.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
