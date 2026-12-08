@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“RAG pipelines feel smoother when the retrieval cache hits before the LLM even starts generating.”_
+> _“Debugging the RAG pipeline while the React UI stalls—sometimes the bottleneck is just the token limit.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
