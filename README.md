@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Debugging the RAG pipeline while the React UI stalls—sometimes the bottleneck is just the token limit.”_
+> _“Balancing vector search latency with UI responsiveness feels like the most satisfying part of building RAG‑powered full‑stack apps.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
