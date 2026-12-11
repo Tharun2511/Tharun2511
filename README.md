@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Balancing vector search latency with React UI responsiveness reminds me why RAG pipelines demand both solid engineering and relentless curiosity.”_
+> _“RAG pipelines feel smoother when the retrieval layer respects vector semantics more than my initial prompt hacks.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
