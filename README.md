@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“RAG pipelines feel smoother when the retrieval layer respects vector semantics more than my initial prompt hacks.”_
+> _“RAG pipelines feel like stitching together puzzles—React UI, NestJS glue, and LLM prompts finally click.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
