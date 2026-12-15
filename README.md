@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Ragging data into context windows feels like stitching a puzzle where every piece suddenly whispers its own model.”_
+> _“Balancing vector stores and React state feels like walking a tightrope, but the latency payoff is worth the hassle.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
