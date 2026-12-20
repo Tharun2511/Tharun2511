@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Debugging a prompt feels like chasing a bug in React: both require tracing invisible state until the system finally behaves.”_
+> _“Debugging vector stores while refactoring React hooks reminds me why RAG feels more art than engineering.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
