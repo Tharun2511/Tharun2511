@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Debugging vector embeddings while the UI flickers reminds me that good AI feels like seamless full‑stack craftsmanship.”_
+> _“Balancing prompt engineering with API latency feels like debugging a full‑stack app, only the data lives in the model.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
