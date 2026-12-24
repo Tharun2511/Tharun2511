@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Balancing prompt engineering with API latency feels like debugging a full‑stack app, only the data lives in the model.”_
+> _“Debugging prompts feels like refactoring code—every tweak reshapes the model's behavior just as a commit reshapes an app.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
