@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Debugging vector stores while refactoring React hooks reminds me that clean APIs matter more than fancy LLM hype.”_
+> _“Balancing vector search latency with React UI responsiveness reminds me why observability matters more than model hype.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
