@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Debugging prompt chaining while refactoring the API feels like juggling state between React and LLMs.”_
+> _“RAG pipelines feel smoother when the API contracts stay immutable and the prompt templates stay readable.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
