@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Debugging token limits feels like tuning a guitar—every riff of context must stay in tune.”_
+> _“Balancing vector search latency with UI responsiveness reminds me that good RAG feels like a well‑tuned full‑stack conversation.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
