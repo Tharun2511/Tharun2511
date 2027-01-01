@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Balancing vector search latency with UI responsiveness reminds me that good RAG feels like a well‑tuned full‑stack conversation.”_
+> _“Balancing latency and relevance feels like juggling code and prompts—React UI, Nest backend, and RAG all in sync.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
