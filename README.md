@@ -28,7 +28,7 @@
 > **This README is, quite literally, a small AI app I built. It's the work, demonstrating itself.**
 
 <!--START_SECTION:ai-note-->
-> _“Balancing latency and relevance feels like juggling code and prompts—React UI, Nest backend, and RAG all in sync.”_
+> _“Debugging LLM context windows feels like tuning a React state tree—painful, precise, and oddly satisfying.”_
 
 <sub>🟢 auto-generated · powered by an LLM on Groq · updates daily via GitHub Actions</sub>
 <!--END_SECTION:ai-note-->
